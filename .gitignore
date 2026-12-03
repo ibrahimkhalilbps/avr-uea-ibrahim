@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+data/recordings/*
+!data/recordings/.gitkeep
+data/mouth_roi.json
+models/*
+results/*
+figures/*
+*.wav
+
+data/prepared/
+assets/*.task
